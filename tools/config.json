@@ -1,0 +1,33 @@
+{
+ "n": 6084,
+ "name": "Urban History & Heritage Guide",
+ "function": "Guide to the architectural styles of the streets",
+ "palette": "#c792ea",
+ "layout": "facade-bands",
+ "port": 60840,
+ "defaults": [
+  45.0,
+  18.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  27.0,
+  3.86,
+  39.0,
+  40.0
+ ],
+ "inputs": [
+  "Street styles to identify",
+  "Already identified",
+  "Identified per walk",
+  "Walks planned"
+ ],
+ "outputs": [
+  "Still to identify",
+  "Needed per walk",
+  "Projected identified",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"22\" width=\"72\" height=\"80\" rx=\"6\" fill=\"none\" stroke=\"#c792ea\" stroke-width=\"6\"/><path d=\"M24 48 h72 M24 74 h72 M48 22 v80 M72 22 v80\" stroke=\"#c792ea\" stroke-width=\"4\"/></svg>"
+}
